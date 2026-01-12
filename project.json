@@ -1,0 +1,33 @@
+{
+  "title": "Actividades",
+  "date": "30/10/25",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "CrucigramaPrNo.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 9,
+  "totalSize": 198355,
+  "files": [
+    "CrucigramaPrNo.jclic",
+    "CrucigramaPrNo.jclic.js",
+    "factpre.png",
+    "factres.png",
+    "favicon.ico",
+    "formulas.jpg",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "opciressssssssssss.png",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
